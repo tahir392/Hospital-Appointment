@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hospital Appointment Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Hospital Appointment Booking</h1>
+    <p>Book Your Doctor Appointment Online</p>
+
+    <form action="submit.php" method="POST" id="bookingForm">
+
+        <label>Patient Name</label>
+        <input type="text" name="name" id="name"
+        placeholder="Enter patient name" required>
+
+        <label>Email Address</label>
+        <input type="email" name="email"
+        placeholder="Enter email" required>
+
+        <label>Phone Number</label>
+        <input type="tel" name="phone"
+        pattern="[0-9]{10}" placeholder="10 digit number" required>
+
+        <label>Age</label>
+        <input type="number" name="age"
+        min="1" max="120" placeholder="Enter age" required>
+
+        <label>Gender</label>
+        <select name="gender" required>
+            <option value="">Select Gender</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+        </select>
+
+        <label>Select Department</label>
+        <select name="department" required>
+            <option value="">Choose Department</option>
+            <option>Cardiology</option>
+            <option>Dermatology</option>
+            <option>Neurology</option>
+            <option>Orthopedics</option>
+            <option>General Medicine</option>
+            <option>Pediatrics</option>
+        </select>
+
+        <label>Select Doctor</label>
+        <input type="text" name="doctor"
+        placeholder="Enter doctor name" required>
+
+        <label>Appointment Date</label>
+        <input type="date" name="date"
+        min="<?php echo date('Y-m-d'); ?>" required>
+
+        <label>Appointment Time</label>
+        <select name="time" required>
+            <option value="">Select Time</option>
+            <option>09:00 AM</option>
+            <option>10:00 AM</option>
+            <option>11:00 AM</option>
+            <option>02:00 PM</option>
+            <option>03:00 PM</option>
+            <option>04:00 PM</option>
+        </select>
+
+        <label>Reason for Appointment</label>
+        <textarea name="reason"
+        placeholder="Enter your reason" required></textarea>
+
+        <button type="submit">Book Appointment</button>
+
+    </form>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
